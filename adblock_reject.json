@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -122784,6 +122783,7 @@
         "dm.pushic.com",
         "dm.ropescoursesinc.com",
         "dm.sexfortokens.com",
+        "dm.slim01.jp",
         "dm.smasfleet.jp",
         "dm.smfl.jp",
         "dm.stagestage-cdigitalicom.joatoon.net.daraz.com",
@@ -709740,6 +709740,7 @@
         "stats.ekomenyong.com",
         "stats.elcrucerista.es",
         "stats.elementary.io",
+        "stats.eliasruiz.com",
         "stats.eliteclng.com",
         "stats.eliveshop.de",
         "stats.elixir-lang.org",
@@ -715651,6 +715652,7 @@
         "t.frtyi.com",
         "t.fruitbreak.nz",
         "t.fudiko.lv",
+        "t.fullres.net",
         "t.fullstacksveltekit.com",
         "t.fun-base.be",
         "t.funderpro.com",
@@ -780011,5 +780013,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
