@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -566961,6 +566960,7 @@
         "lens.uxsolutions.co.uk",
         "lensio.net.daraz.com",
         "lenz-pa.elementera.com",
+        "leo-common.hepsiburada.com",
         "leo.goplay.be",
         "leo.hepsiburada.com",
         "leo.lobsite.com",
@@ -712945,6 +712945,7 @@
         "sudoku34.rumbleapp.gg",
         "suezs.tiffany.it",
         "suezuk.tt.omtrdc.net",
+        "sufae.com",
         "sufesj.shop4runners.com",
         "sufetv.chefuniforms.com",
         "sugabyte.actonservice.com",
@@ -780019,5 +780020,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
