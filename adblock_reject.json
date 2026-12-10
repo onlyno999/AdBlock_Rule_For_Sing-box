@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -98629,6 +98630,7 @@
         "clubpartnerkube-partner.net.daraz.com",
         "clubpartnerpush.net.daraz.com",
         "clubpartnerwww.tester-partner-assets.net.daraz.com",
+        "clumsy.xhamster.com",
         "clupudappr-is-1-2.net.daraz.com",
         "cluster-416d8c72-2abb-4.tt-qe-ci1.omtrdc.net",
         "cluster-5420dcc9-a761-4.tt.omtrdc.net",
@@ -780017,6 +780019,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
