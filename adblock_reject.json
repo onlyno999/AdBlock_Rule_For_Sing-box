@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -51278,6 +51279,7 @@
         "aivvr.laredoute.co.uk",
         "aivzcmvrl8ll6rx7.mobilecl.bellsouth.net.daraz.com",
         "aix.apidocscar37.net.daraz.com",
+        "aixczpyxgcbiu.space",
         "aixmqgygvui.com",
         "aizhantj.com",
         "aiztl.eloquii.com",
@@ -52998,6 +53000,7 @@
         "analytics.churchtools.website",
         "analytics.churnzero.net",
         "analytics.cibcrewards.com",
+        "analytics.cinecat.eu",
         "analytics.cinematoday.jp",
         "analytics.cirroenergy.com",
         "analytics.cityskydive.nl",
@@ -737852,6 +737855,7 @@
         "umami.mcpgood.com",
         "umami.mertwang.top",
         "umami.napoboczu.pl",
+        "umami.reelix.ac",
         "umami.shiaqiang.cv",
         "umami.stayspiced.com",
         "umami.trackiq.com",
@@ -780020,6 +780024,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
