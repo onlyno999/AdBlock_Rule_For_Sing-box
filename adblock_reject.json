@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -492579,6 +492578,7 @@
         "events.drogariaveracruz.com.br",
         "events.drtuberlive.com",
         "events.dunnhumby.com",
+        "events.easyterra.com",
         "events.edaville.com",
         "events.elementfleet.com",
         "events.elliemae.com",
@@ -614344,6 +614344,7 @@
         "moviesraja.net.daraz.com",
         "movil00-bootstrap.net.daraz.com",
         "movil9-sjc12-dr01.net.daraz.com",
+        "mowell.tech",
         "moxiplayer-ss.checkoutera.com",
         "moxiplayer-ss.topashopo.com",
         "moxtra.actonservice.com",
@@ -780024,5 +780025,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
