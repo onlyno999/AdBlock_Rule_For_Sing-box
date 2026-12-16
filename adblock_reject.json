@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -51076,6 +51075,7 @@
         "agi-static.indiatimes.com",
         "agilecrm.com",
         "agilenttechnologies.tt.omtrdc.net",
+        "agilesrv.com",
         "agility.cartoonnetwork.com",
         "agility.cnn.com",
         "agility.cnvrm.com",
@@ -53543,6 +53543,7 @@
         "analytics.fukugyo.app",
         "analytics.fukusatogama33.com",
         "analytics.funjet.com",
+        "analytics.funsites.app",
         "analytics.futuro360.com",
         "analytics.fxonlinebanking.com",
         "analytics.gamefinity.io",
@@ -797017,5 +797018,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
