@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -48053,6 +48052,7 @@
         "adevopsns2licationsdocker.net.daraz.com",
         "adex.kintetsu-re.co.jp",
         "adex.predear.com",
+        "adexchangeclear.com",
         "adf.rettungshunde-sealdogs.com",
         "adf.underhentai.net",
         "adfgdsd2.adskiller.com",
@@ -48207,6 +48207,7 @@
         "admd7admadmadm0motieas.net.daraz.com",
         "admdsfreya.net.daraz.com",
         "admeasure.hh-online.jp",
+        "admediacore.com",
         "admeira.ch",
         "admemailvisionbackend.net.daraz.com",
         "admetric-partneri-localhost.net.daraz.com",
@@ -674585,6 +674586,7 @@
         "risingtidegames.net.daraz.com",
         "risk-api-tests.accountausflphdisp01-vip.tt-qe2.omtrdc.net",
         "risk.aonunited.com",
+        "riskaudioblinked.com",
         "riskpoc.trip.com",
         "riteaid.tt.omtrdc.net",
         "ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou",
@@ -676535,6 +676537,7 @@
         "rtbscale.com",
         "rtbserve.io",
         "rtbstatic.clickmi.net",
+        "rtbtrackie.com",
         "rtbuniverse.com",
         "rtc-logger-va.tiktokv.com",
         "rtc-logger.bytevcloud.com",
@@ -797024,5 +797027,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
