@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -65531,6 +65530,7 @@
         "belajarmatematika062stage-mca.net.daraz.com",
         "belajarmatematika062stageobong.net.daraz.com",
         "belanger.net.anwalt.de",
+        "belatedexternal.com",
         "belatinamericaav.net.daraz.com",
         "belbellayy-stage-obong.net.daraz.com",
         "belbellayy.net.daraz.com",
@@ -663362,6 +663362,7 @@
         "plumbus.nexspark.com",
         "plumbus.nexspark.org",
         "plume.canardbourre.fr",
+        "plump-plastic.com",
         "plus.bezvavlasy.cz",
         "plus.mameradivlasy.cz",
         "plus.nurseregistry.com",
@@ -754673,6 +754674,7 @@
         "unet.net.daraz.com",
         "unf.wyndhamhotelgroup.tt.omtrdc.net",
         "unfilteredsessionswithjen.tt.omtrdc.net",
+        "unfolded-uncle.com",
         "unfoldedtrade.com",
         "ungdomsskolen-staging-stage.asp.net.daraz.com",
         "ungdomsskolen-staging-stage.hasani.net.daraz.com",
@@ -797048,5 +797050,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
