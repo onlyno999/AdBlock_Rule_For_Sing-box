@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -52464,6 +52465,7 @@
         "amazonwebservicesinc.tt.omtrdc.net",
         "amazonwebstore.tt.omtrdc.net",
         "ambasadorky.zenyzenam.cz",
+        "ambersequence.com",
         "ambidextrously-erotic.xhamsterlive.info",
         "ambition.net.daraz.com",
         "amc.nlmc.dev",
@@ -797035,6 +797037,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
