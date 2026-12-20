@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -85604,6 +85603,7 @@
         "center.goaserv.com",
         "centermarkplacements.actonservice.com",
         "centerparcsoperating.tt.omtrdc.net",
+        "centinelanalytica.com",
         "centionetione.tt.omtrdc.net",
         "centipede.davimug.com",
         "centos-systemd-docker.net.daraz.com",
@@ -797054,5 +797054,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
