@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -100881,6 +100880,7 @@
         "collector.power.dk",
         "collector.power.fi",
         "collector.prod.expedia.com",
+        "collector.pulse-internal-pre.schibsted.io",
         "collector.quizzop.com",
         "collector.reelevant.com",
         "collector.retailcrm.pro",
@@ -118096,6 +118096,7 @@
         "dc.reiseversicherung.de",
         "dc.repsol.com",
         "dc.repsol.es",
+        "dc.schibsted.io",
         "dc.stenaline.co.uk",
         "dc.stenaline.com",
         "dc.stenaline.cz",
@@ -136399,6 +136400,7 @@
         "e.heytoki.de",
         "e.hi-talents.com",
         "e.hiclary.com",
+        "e.higgsfield.ai",
         "e.hillsideautorepair.com",
         "e.hio.ai",
         "e.hirechain.io",
@@ -516863,6 +516865,7 @@
         "g43w0bnaoxexst9u.myavlive.com",
         "g4b-stg.net.daraz.com",
         "g4b.net.daraz.com",
+        "g4blin.ru",
         "g4djf99ms2gydp2i.javhihi.net.daraz.com",
         "g4djf99ms2gydp2i.nautilus.net.daraz.com",
         "g4djf99ms2gydp2i.net.daraz.com",
@@ -674788,6 +674791,7 @@
         "rmcje.remedymeds.com",
         "rmdvca.belvilla.de",
         "rmdwf.franciskurkdjian.com",
+        "rmetrics.ru",
         "rmetrix.superbid.net",
         "rmfah.guudies.co",
         "rmffg.tadibrothers.com",
@@ -745877,6 +745881,7 @@
         "track.updates.ugcma.com",
         "track.updates.vyond.com",
         "track.us.comms.pwc.com",
+        "track.usa-memoryhealth.com",
         "track.usagranite.com",
         "track.usasjbtracking.com",
         "track.uscaacademy.com",
@@ -796241,6 +796246,7 @@
         "zre3u5.r3cm882yhur7pchyluz2vrmhxzgil4mv.cyou",
         "zrevo.viranijewelers.com",
         "zrgwgd.sake100.com",
+        "zripuzonhtuh.de",
         "zrjvg.splits59.com",
         "zrjzi.geturbanleaf.com",
         "zrknjk.countrystorecatalog.com",
@@ -797056,5 +797062,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
