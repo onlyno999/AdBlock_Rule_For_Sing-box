@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -84408,7 +84409,6 @@
         "cdn.delutza.com",
         "cdn.dezacibesodexi.com",
         "cdn.dfsdk.com",
-        "cdn.diginetica.net",
         "cdn.djtig.com",
         "cdn.dminorschool.com",
         "cdn.dnhay.com",
@@ -797069,6 +797069,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
