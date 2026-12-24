@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -110613,6 +110614,7 @@
         "d2bi.tt-qe2.omtrdc.net",
         "d2bs5vtcw2lxsv.cloudfront.net",
         "d2c-lp.mobilefirst.digital",
+        "d2c.aws.amazon.com",
         "d2c.dr-wack.com",
         "d2c01bd392.c3716cda2f.com",
         "d2c218ad8b014e8a816a42c7c4c693ec.myavlive.com",
@@ -606675,8 +606677,8 @@
         "log.sexfortokens.com",
         "log.sexygirlspics.live",
         "log.shemale.show",
-        "log.shortbread.analytics.console.aws.a2z.com",
         "log.shortbread.aws.dev",
+        "log.shortbread.console.api.aws",
         "log.shufoo.net",
         "log.sina.cn",
         "log.smartclearpro.com",
@@ -628265,6 +628267,7 @@
         "monitoring.net.daraz.com",
         "monitoring.paw-wow.de",
         "monitoring.rottne.com",
+        "monitoring.senpai.house",
         "monitoring.sexfortokens.com",
         "monitoring.spankbanglive.com",
         "monitoring.strp.chat",
@@ -691849,6 +691852,7 @@
         "short.pre.yqb.jp",
         "short.stg.paven.io",
         "short.yqb.jp",
+        "shortbread.analytics.console.aws.a2z.com",
         "shortener.np6.com",
         "shortlink.upnotch.com",
         "shovon.zelonii.com",
@@ -740651,6 +740655,7 @@
         "tools.rottne.com",
         "tools.runetki.co",
         "tools.sexfortokens.com",
+        "tools.shortbread.panorama.console.api.aws",
         "tools.spankbanglive.com",
         "tools.stripchat.ooo",
         "tools.stripchat.porn",
@@ -797076,6 +797081,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
