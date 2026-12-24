@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -654668,6 +654667,7 @@
         "pa.bellewaerde.be",
         "pa.bibliosansfrontieres.be",
         "pa.boskia.org",
+        "pa.cdn.uis.awsstatic.com",
         "pa.centrefrance.com",
         "pa.centrefrance.com.cdn.cloudflare.net",
         "pa.cfelicio.com",
@@ -797081,5 +797081,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
