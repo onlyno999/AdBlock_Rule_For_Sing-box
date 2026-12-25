@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -47228,6 +47229,7 @@
         "acoac-cfw-c2s-01-n6x026.net.daraz.com",
         "acoarecovery-stage-stage-legacy.net.daraz.com",
         "acoarecoverystageescortbabylon.net.daraz.com",
+        "acobt.tech",
         "acollector.wb.ru",
         "acompanhamentosolicitantestaging-javhihi.net.daraz.com",
         "acompanhamentosolicitantestaging.mp4teluguwap.net.daraz.com",
@@ -47520,6 +47522,9 @@
         "ad-events-lhr11.g.flashtalking.com",
         "ad-files.classting.com",
         "ad-heros.com",
+        "ad-host-backup-america.oss-us-west-1.aliyuncs.com",
+        "ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com",
+        "ad-host-backup-europe.oss-eu-central-1.aliyuncs.com",
         "ad-imp.jtbc.co.kr",
         "ad-kraft.aloe-tallow.com",
         "ad-log-upload-os.hoyoverse.com",
@@ -90291,6 +90296,7 @@
         "ciwww-testingco-capwap-v2.net.daraz.com",
         "cixmelisa.goasrv.com",
         "cixrak.5159289.jp",
+        "cizaa.tech",
         "cizion.com",
         "cizml.wyndhamhotels.com",
         "cizzvi.beldona.com",
@@ -101379,6 +101385,7 @@
         "comp-uat-ohsim.net.daraz.com",
         "companiesoffice.staging-mr.net.daraz.com",
         "companiesofficeoviesmobile.net.daraz.com",
+        "companinons.site",
         "companion.binoxxo.pro",
         "companionbalancer.net.daraz.com",
         "company-filter-service.net.daraz.com",
@@ -106371,6 +106378,7 @@
         "cpm.xrtb.io",
         "cpmendillorri.stageconbert2mp3.net.daraz.com",
         "cpmetrics.chiropracticappointments.com",
+        "cpmmax.site",
         "cpmstar.com",
         "cpnll.sokolovelaw.com",
         "cpnwgt.freedrinkingwater.com",
@@ -110475,6 +110483,7 @@
         "d108nnfn2eigw4.cloudfront.net",
         "d10fhz7gnk5369.cloudfront.net",
         "d10lpsik1i8c69.cloudfront.net",
+        "d10sbd116h2zht.cloudfront.net",
         "d10vy5gom1ed53.cloudfront.net",
         "d114-track.login-freshegg.net.daraz.com",
         "d114-track1.lab-freshegg.net.daraz.com",
@@ -118770,6 +118779,7 @@
         "deep1.myfitapp.de",
         "deep2.mybites.io",
         "deep2.small-bites.com",
+        "deepads.ru",
         "deepcrawl.actonservice.com",
         "deepdive.zum.com",
         "deeplink-app-tst.olympia.nl",
@@ -550940,6 +550950,7 @@
         "helvetia.tt.omtrdc.net",
         "helveticor.tt-qe-ci1.omtrdc.net",
         "helwan.net.daraz.com",
+        "hely.tech",
         "hem.goaserv.com",
         "hema-be-nl.goasrv.com",
         "hemarket-berndpulchmedotcom.net.daraz.com",
@@ -610483,6 +610494,7 @@
         "m-store.gronard.de",
         "m-stratovibe.prod.suno.com",
         "m-t.topya.com",
+        "m-tag.tver.jp",
         "m-test.go4.io",
         "m-test.papertrail.io",
         "m.10xagent.net",
@@ -626635,6 +626647,7 @@
         "mis.maisonsoksi.com",
         "misc.api.snaptube.app",
         "miseventos.orem.com.mx",
+        "miskyc.tech",
         "missfq.e.bauermedia.co.nz",
         "missionrs.actonservice.com",
         "missions-006-zigzagstr.net.daraz.com",
@@ -651003,6 +651016,7 @@
         "okunhl.tt.omtrdc.net",
         "okurka.xxxdasi.net",
         "okvipbacklink.com",
+        "okvmm.tech",
         "okw.schillingengineering.de",
         "ol.dutchrosemedia.com",
         "olacontent.schwab.com",
@@ -660880,6 +660894,7 @@
         "pcifilelib-ht-1.net.daraz.com",
         "pciokm.glamuse.com",
         "pck.fbautoreplyai.com",
+        "pckqac.tech",
         "pcl.pinkcarleasing.co.uk",
         "pclog.3u.com",
         "pcma.actonservice.com",
@@ -687028,6 +687043,7 @@
         "service-ad-image-ga-weighted.prd.pluto.tv",
         "service-ad-image-ga.prd.pluto.tv",
         "service-ad-impression-proxy-use1-1.prd.pluto.tv",
+        "service-ads-api.tver.jp",
         "service-api.flarelane.com",
         "service-connectedtwtelecom.azure.net.daraz.com",
         "service-deschutes.net.anwalt.de",
@@ -728958,6 +728974,7 @@
         "success.www.edequitylab.org",
         "success.www.neonopportunity.org",
         "success.zaius.com",
+        "successwe.site",
         "succulents.pasiora.com",
         "succulents.pasiora.de",
         "suchanalytik.hideandsec.sh",
@@ -740850,6 +740867,7 @@
         "topikantiko.openapp.link",
         "toplayer.ropescoursesinc.com",
         "topmeat.openapp.link",
+        "topnotchs.tech",
         "topofthehill.brynje.no",
         "toponadss.com",
         "toppocztapoczta.net.daraz.com",
@@ -750425,6 +750443,7 @@
         "trk.anskincaresa.com",
         "trk.anthology.com",
         "trk.aplazame.com",
+        "trk.appleads.ru",
         "trk.application.security",
         "trk.appliedintelligence.com",
         "trk.appliedintelligence.live",
@@ -797081,6 +797100,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
