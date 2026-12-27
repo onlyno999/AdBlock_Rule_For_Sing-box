@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -49154,7 +49155,6 @@
         "adserver.infotorg.se",
         "adserver.kimia.es",
         "adserver.kozoom.com",
-        "adserver.pandora.com",
         "adserver.rtvdrenthe.nl",
         "adserver.rtvutrechtreclame.nl",
         "adserver.shadow.snapads.com",
@@ -797101,6 +797101,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
