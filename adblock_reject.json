@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -153665,6 +153666,7 @@
         "evt.optisantis.io",
         "evt.red-conversion.com",
         "evt.technrityam.com",
+        "evt.uchi.ru",
         "evtai.coegawear.com",
         "evthz.maisonmiru.com",
         "evts.ecocart.io",
@@ -311873,6 +311875,7 @@
         "px.adfulplatform.com",
         "px.adhigh.net",
         "px.bloomify.ca",
+        "px.brandsystem.group",
         "px.bridgeconvert.com",
         "px.conta49.com.br",
         "px.dmp.zaloapp.com",
@@ -438876,6 +438879,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
