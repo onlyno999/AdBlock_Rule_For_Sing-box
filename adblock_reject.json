@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -63070,6 +63069,7 @@
         "assets.emser.de",
         "assets.ergoscience.com",
         "assets.estudioseconomicos.co",
+        "assets.experticity.com",
         "assets.extremefitness.no",
         "assets.fapsite.live",
         "assets.feelgoodstore.no",
@@ -88455,6 +88455,7 @@
         "cdn2.ofbasis.com",
         "cdn2.online.gatehousebanksavings.com",
         "cdn2.onlinebusiness.sound.ag",
+        "cdn2.pantheon.io",
         "cdn2.rottne.com",
         "cdn2.sales-frontier.com",
         "cdn2.services.fordmoney.co.uk",
@@ -328556,6 +328557,7 @@
         "s.mosaik.berlin",
         "s.motocorner.es",
         "s.mozartai.com",
+        "s.mozzartbet.com",
         "s.mpanel.biz",
         "s.mudkyzmsm.com",
         "s.muhlenberg.edu",
@@ -330927,6 +330929,7 @@
         "sbatzb.ebags.com",
         "sbbmzg.boks.app",
         "sbc-app-links.specialized.com",
+        "sbc.digitalocean.com",
         "sbcigp.ilovewig.jp",
         "sbcmt.curlmix.com",
         "sbcxck.bannerbuzz.co.uk",
@@ -445830,5 +445833,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
